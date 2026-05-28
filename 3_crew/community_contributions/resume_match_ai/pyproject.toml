@@ -8,7 +8,7 @@ dependencies = [
     "crewai[tools]>=0.126.0,<1.0.0",
     "langchain-anthropic>=0.3.15",
     "pypdf>=5.6.0",
-    "requests>=2.32.3",
+    "requests>=2.33.0",
 ]
 
 [project.scripts]
