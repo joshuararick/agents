@@ -6,7 +6,7 @@ aiofiles==24.1.0
     #   gradio
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.12
+aiohttp==3.14.0
     # via
     #   langchain-community
     #   semantic-kernel
@@ -469,7 +469,7 @@ pymeta3==0.5.1
     # via pybars4
 pyopenssl==25.1.0
     # via aiortc
-pypdf==5.6.0
+pypdf==6.12.0
     # via agents (pyproject.toml)
 pypdf2==3.0.1
     # via agents (pyproject.toml)
@@ -582,7 +582,7 @@ sse-starlette==2.3.6
     # via mcp
 stack-data==0.6.3
     # via ipython
-starlette==0.46.2
+starlette==1.0.1
     # via
     #   fastapi
     #   gradio
