@@ -387,7 +387,7 @@ pygments==2.19.2
     #   ipython-pygments-lexers
     #   mkdocs-material
     #   rich
-pyjwt==2.10.1
+pyjwt==2.13.0
     # via crewai
 pymdown-extensions==10.16
     # via mkdocs-material
