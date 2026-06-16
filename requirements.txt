@@ -461,7 +461,7 @@ pygments==2.19.1
     #   ipython
     #   ipython-pygments-lexers
     #   rich
-pyjwt==2.10.1
+pyjwt==2.13.0
     # via msal
 pylibsrtp==0.12.0
     # via aiortc
@@ -469,7 +469,7 @@ pymeta3==0.5.1
     # via pybars4
 pyopenssl==25.1.0
     # via aiortc
-pypdf==5.6.0
+pypdf==6.12.0
     # via agents (pyproject.toml)
 pypdf2==3.0.1
     # via agents (pyproject.toml)
