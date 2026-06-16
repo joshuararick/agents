@@ -6,7 +6,7 @@ aiofiles==24.1.0
     #   gradio
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.12
+aiohttp==3.14.1
     # via
     #   langchain-community
     #   semantic-kernel
@@ -461,7 +461,7 @@ pygments==2.19.1
     #   ipython
     #   ipython-pygments-lexers
     #   rich
-pyjwt==2.10.1
+pyjwt==2.13.0
     # via msal
 pylibsrtp==0.12.0
     # via aiortc
@@ -482,7 +482,7 @@ python-dotenv==1.1.0
     #   pydantic-settings
 python-http-client==3.3.7
     # via sendgrid
-python-multipart==0.0.20
+python-multipart==0.0.31
     # via
     #   gradio
     #   mcp
