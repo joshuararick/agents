@@ -263,7 +263,7 @@ langchain-text-splitters==0.3.8
     # via langchain
 langgraph==0.4.8
     # via agents (pyproject.toml)
-langgraph-checkpoint==2.0.26
+langgraph-checkpoint==4.1.1
     # via
     #   langgraph
     #   langgraph-checkpoint-sqlite
@@ -272,9 +272,9 @@ langgraph-checkpoint-sqlite==2.0.10
     # via agents (pyproject.toml)
 langgraph-prebuilt==0.2.2
     # via langgraph
-langgraph-sdk==0.1.70
+langgraph-sdk==0.3.15
     # via langgraph
-langsmith==0.3.45
+langsmith==0.8.18
     # via
     #   agents (pyproject.toml)
     #   langchain
@@ -445,7 +445,7 @@ pydantic==2.11.5
     #   semantic-kernel
 pydantic-core==2.33.2
     # via pydantic
-pydantic-settings==2.9.1
+pydantic-settings==2.14.2
     # via
     #   langchain-community
     #   mcp
@@ -469,7 +469,7 @@ pymeta3==0.5.1
     # via pybars4
 pyopenssl==25.1.0
     # via aiortc
-pypdf==5.6.0
+pypdf==6.13.3
     # via agents (pyproject.toml)
 pypdf2==3.0.1
     # via agents (pyproject.toml)
