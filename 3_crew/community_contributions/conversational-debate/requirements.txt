@@ -128,7 +128,7 @@ googleapis-common-protos==1.70.0
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-gradio==5.38.0
+gradio==6.15.0
     # via debate-prep-ai (pyproject.toml)
 gradio-client==1.11.0
     # via gradio
@@ -211,7 +211,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 kubernetes==33.1.0
     # via chromadb
-litellm==1.72.6
+litellm==1.84.0
     # via crewai
 markdown==3.8.2
     # via
