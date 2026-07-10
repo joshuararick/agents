@@ -52,7 +52,7 @@ fsspec==2025.9.0
     # via
     #   gradio-client
     #   huggingface-hub
-gradio==5.49.1
+gradio==6.15.0
     # via agents (pyproject.toml)
 gradio-client==1.13.3
     # via gradio
@@ -144,7 +144,7 @@ pygments==2.19.2
     # via
     #   ipython
     #   rich
-pypdf==6.1.1
+pypdf==6.13.3
     # via agents (pyproject.toml)
 python-dateutil==2.9.0.post0
     # via pandas
