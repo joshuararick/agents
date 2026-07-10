@@ -1,5 +1,5 @@
 # v1 stack (see plan.md). Python 3.12 recommended.
-gradio==6.5.1
+gradio==6.15.0
 openai-agents
 httpx>=0.27
 python-dotenv
